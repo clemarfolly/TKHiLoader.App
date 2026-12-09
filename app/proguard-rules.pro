@@ -1,0 +1,7 @@
+-keep class fi.iki.elonen.** { *; }
+-keep class org.apache.commons.net.** { *; }
+-dontwarn org.apache.commons.net.**
+-keepattributes *Annotation*, InnerClasses
+-keepclassmembers class kotlinx.serialization.json.** { *** Companion; }
+-keep,includedescriptorclasses class com.clemarfolly.tkhiloader.**$$serializer { *; }
+-keepclassmembers class com.clemarfolly.tkhiloader.** { *** Companion; kotlinx.serialization.KSerializer serializer(...); }
